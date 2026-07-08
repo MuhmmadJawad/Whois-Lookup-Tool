@@ -1,0 +1,10 @@
+Feature                                Description
+
+Domain lookup                          Registrar, dates, name servers, DNSSEC, EPP status
+IP address lookup                      Network block, org, country, ASN, abuse contact
+Smart input                            Accepts plain domains, IPs, or full pasted URLs
+Multi-registry                         Tries ARIN → RIPE → APNIC → LACNIC → AFRINIC → ipapi.co
+Expiry warnings                        Shows "expires in X days" next to the expiry date
+Raw mode                               Dumps full JSON / WHOIS response for debugging
+Interactive REPL                       Query multiple targets in one session
+Module-friendly                        Import and call functions directly from other scripts
